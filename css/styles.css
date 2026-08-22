@@ -1,4 +1,4 @@
-/* ===== CSS COMPLETO AJUSTADO AL HTML FINAL ===== */
+/* AJUSTADO */
 
 :root {
   --naranja: #ff8c00;
@@ -115,7 +115,9 @@ body {
   border-radius: 16px;
   box-shadow: var(--sombra);
   border: 1px solid var(--gris-medio);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .hero-content.tarjeta:hover {
@@ -319,7 +321,9 @@ body {
   border-radius: 16px;
   box-shadow: var(--sombra);
   text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .paso:hover {
@@ -414,8 +418,8 @@ body {
 }
 
 .carrusel-flecha:hover {
-    background-color: var(--negro);
-    transform: translateY(-50%) scale(1.1);
+  background-color: var(--negro);
+  transform: translateY(-50%) scale(1.1);
 }
 
 .carrusel-anterior {
@@ -481,7 +485,9 @@ body {
   border-radius: 10px;
   font-family: inherit;
   font-size: 1rem;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .form-grupo input:focus,
@@ -503,7 +509,9 @@ body {
   font-size: 1.05rem;
   font-weight: 600;
   padding: 14px 24px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .btn-enviar:hover {

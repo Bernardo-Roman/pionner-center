@@ -1,11 +1,9 @@
-// PionnerCenter - JavaScript nativo con Carrusel
-
 document.addEventListener('DOMContentLoaded', function() {
     // Log de confirmación
     console.log("Pionner Center - Landing Page cargada correctamente");
     console.log("Versión: 2.1.0 | Optimizada SEO + Performance");
 
-    // Registrar Service Worker (PWA)
+    // Registrar Servicio Worker para PWA
     if ('serviceWorker' in navigator) {
         navigator.serviceWorker.register('sw.js')
             .then(function(reg) {
@@ -27,23 +25,23 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // ===== Menú móvil =====
+    // Menú móvil
     initMobileMenu();
 
-    // ===== Scroll suave =====
+    // Scroll suave
     initSmoothScroll();
 
-    // ===== Carrusel de Galería =====
+    // Carrusel de Galería
     initCarrusel();
 
-    // ===== Botón Subir =====
+    // Botón Subir al Inicio
     initBotonSubir();
 
-    // ===== Formulario de Contacto =====
+    // Formulario de Contacto
     initContactoForm();
 });
 
-// ===== Menú móvil =====
+//  Menú móvil
 function initMobileMenu() {
     const menuToggle = document.querySelector('.menu-toggle');
     const navLinks = document.querySelector('.nav-links');
@@ -70,7 +68,7 @@ function initMobileMenu() {
     });
 }
 
-// ===== Scroll suave =====
+//  Scroll suave para navegación interna 
 function initSmoothScroll() {
     const smoothLinks = document.querySelectorAll('a[href^="#"]');
     
@@ -98,7 +96,7 @@ function initSmoothScroll() {
     });
 }
 
-// ===== Carrusel de Galería =====
+//  Carrusel de Galería 
 function initCarrusel() {
     const slides = document.querySelectorAll('.carrusel-slide');
     const indicadores = document.querySelectorAll('.indicador');
@@ -199,7 +197,7 @@ function initCarrusel() {
     console.log('Carrusel iniciado - Auto-rotación cada ' + (TIEMPO_AUTO / 1000) + ' segundos');
 }
 
-// ===== Botón Subir al Inicio =====
+// Botón Subir al Inicio de la página
 function initBotonSubir() {
     const btnSubir = document.getElementById('btnSubir');
     
@@ -224,7 +222,7 @@ function initBotonSubir() {
     });
 }
 
-// ===== Formulario de Contacto =====
+// Formulario de Contacto 
 function initContactoForm() {
     const form = document.getElementById('contactoForm');
 
@@ -292,7 +290,7 @@ function initContactoForm() {
     });
 }
 
-// ===== Notificación verde inferior =====
+// Notificación verde inferior 
 function mostrarNotificacion(mensaje) {
     const notificacion = document.createElement('div');
     notificacion.className = 'notificacion';
