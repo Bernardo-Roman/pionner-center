@@ -13,6 +13,8 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
     <link rel="stylesheet" href="css/styles.css" />
 
     <!-- EmailJS -->
@@ -25,12 +27,14 @@
   </head>
 
   <body>
-    <!-- NAVBAR -->
     <nav class="navbar">
       <div class="container">
-        <a href="#" class="logo">
-          <img src="img/logo.svg" alt="Pioneer Center" />
-        </a>
+        <div class="logo-container">
+          <a href="#" class="logo">
+            <img src="img/logo.svg" alt="Pioneer Center" />
+          </a>
+          <span class="slogan">Tu mejor elección</span>
+        </div>
 
         <ul class="nav-links">
           <li><a href="#inicio">Inicio</a></li>
@@ -47,7 +51,6 @@
       </div>
     </nav>
 
-    <!-- HERO -->
     <section id="inicio" class="hero">
       <div class="container">
         <div class="hero-content tarjeta">
@@ -116,7 +119,6 @@
       </div>
     </section>
 
-    <!-- SERVICIOS -->
     <section id="servicios" class="servicios">
       <div class="container">
         <h2 class="section-title">
@@ -209,7 +211,6 @@
       </div>
     </section>
 
-    <!-- PLAN CANJE -->
     <section id="canje" class="plan-canje">
       <div class="container">
         <div class="canje-content">
@@ -249,7 +250,6 @@
       </div>
     </section>
 
-    <!-- GALERÍA -->
     <section class="galeria">
       <div class="container">
         <h2 class="section-title">Galería</h2>
@@ -334,7 +334,6 @@
       </div>
     </section>
 
-    <!-- CONTACTO -->
     <section id="contacto" class="contacto">
       <div class="container">
         <h2 class="section-title">Contacto</h2>
@@ -382,7 +381,6 @@
       </div>
     </section>
 
-    <!-- FOOTER -->
     <footer class="footer">
       <div class="container">
         <p>Email: alcidesnoguera2012@hotmail.com</p>
@@ -393,7 +391,6 @@
       </div>
     </footer>
 
-    <!-- BOTONES -->
     <a
       href="https://wa.me/595985939952"
       class="btn-whatsapp"
@@ -407,6 +404,7 @@
       aria-label="Subir al inicio de la página"
     ></button>
 
+    <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
   </body>
 </html>

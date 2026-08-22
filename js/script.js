@@ -1,17 +1,9 @@
 document.addEventListener('DOMContentLoaded', function() {
-    // Log de confirmación
-    console.log("Pionner Center - Landing Page cargada correctamente");
-    console.log("Versión: 2.1.0 | Optimizada SEO + Performance");
 
     // Registrar Servicio Worker para PWA
     if ('serviceWorker' in navigator) {
         navigator.serviceWorker.register('sw.js')
-            .then(function(reg) {
-                console.log('Service Worker registrado:', reg.scope);
-            })
-            .catch(function(err) {
-                console.log('Error al registrar Service Worker:', err);
-            });
+    
     }
 
     // Tracking - WhatsApp click
@@ -21,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function() {
             if (typeof gtag !== 'undefined') {
                 gtag('event', 'click', { event_category: 'whatsapp', event_label: 'contacto' });
             }
-            console.log('WhatsApp clickeado');
+    
         });
     }
 
@@ -89,8 +81,7 @@ function initSmoothScroll() {
                     top: targetPosition,
                     behavior: 'smooth'
                 });
-                
-                console.log("Navegación suave a: " + targetId);
+
             }
         });
     });
@@ -136,7 +127,7 @@ function initCarrusel() {
             }
         });
 
-        console.log('Carrusel: Slide ' + (slideActual + 1) + ' de ' + slides.length);
+    
     }
 
     // Función para slide siguiente
@@ -192,9 +183,8 @@ function initCarrusel() {
         carruselContenedor.addEventListener('mouseleave', iniciarAuto);
     }
 
-    // Iniciar auto-rotación al cargar
+    // Iniciar autorotación al cargar
     iniciarAuto();
-    console.log('Carrusel iniciado - Auto-rotación cada ' + (TIEMPO_AUTO / 1000) + ' segundos');
 }
 
 // Botón Subir al Inicio de la página
@@ -218,7 +208,7 @@ function initBotonSubir() {
             top: 0,
             behavior: 'smooth'
         });
-        console.log('Subiendo al inicio de la página');
+       
     });
 }
 
@@ -259,7 +249,7 @@ function initContactoForm() {
         });
         document.getElementById('time').value = timeString;
 
-        // Deshabilitar botón durante el envío
+        // Deshabilita botón durante el envío
         const btnSubmit = form.querySelector('button[type="submit"]');
         const textoOriginal = btnSubmit.querySelector('span').textContent;
         btnSubmit.disabled = true;
@@ -276,7 +266,7 @@ function initContactoForm() {
                 form.reset();
             }, function(error) {
                 // Error
-                console.error('Error al enviar email:', error);
+            
                 mostrarNotificacion('Error al enviar. Intenta de nuevo o usa WhatsApp.');
                 if (typeof gtag !== 'undefined') {
                     gtag('event', 'submit', { event_category: 'contacto', event_label: 'formulario_error' });
